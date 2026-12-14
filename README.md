@@ -2,7 +2,7 @@
 
 My personal portfolio: who I am, the projects I've built, and a way to leave me a note.
 
-**Live site:** https://SITE-URL
+**Live site:** [portfolio](https://raghad-murad-bouzia-portfolio.netlify.app/)
 
 ![Preview of the portfolio hero](public/og-image.jpg)
 
